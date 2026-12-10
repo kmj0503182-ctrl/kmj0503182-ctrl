@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="100%" role="img" aria-label="함께 이야기 나누기 — kmj0503182@gmail.com">
+  <defs>
+    <style>
+      .f-sans { font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="1196" height="100" rx="18" fill="#12261D"/>
+  <circle cx="52" cy="52" r="18" fill="#1D3A2D"/>
+  <path d="M52 60 V48 M52 52 C52 46 45 44 43 47 C43 51 47 53 52 52 Z M52 50 C52 44 59 42 61 45 C61 49 57 51 52 50 Z" stroke="#6EE7B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="86" y="47" class="f-sans" font-size="17" font-weight="700" fill="#F4F8F5">현장의 작은 불편을 함께 듣고, 실제로 쓰이는 도구를 만듭니다.</text>
+  <text x="86" y="72" class="f-sans" font-size="13.5" font-weight="500" fill="#B8D5C5">사회복지 현장 협업 · 배리어프리 웹 프로덕트 · 프로젝트 문의는 언제든 환영합니다.</text>
+  <rect x="916" y="30" width="248" height="44" rx="12" fill="#0B7A53"/>
+  <text x="1040" y="57" text-anchor="middle" class="f-mono" font-size="13.5" font-weight="600" fill="#FFFFFF">kmj0503182@gmail.com</text>
+</svg>

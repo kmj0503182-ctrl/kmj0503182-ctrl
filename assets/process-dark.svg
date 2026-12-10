@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="100%" role="img" aria-label="이렇게 만듭니다: 현장의 목소리, 낮은 문턱의 설계, 이어받기 쉬운 운영">
+  <defs>
+    <style>
+      .f-sans { font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Card 1 -->
+  <g transform="translate(2, 4)">
+    <rect x="0" y="0" width="382" height="168" rx="16" fill="#12261D" stroke="#254738" stroke-width="1.5"/>
+    <rect x="24" y="22" width="118" height="24" rx="12" fill="#1B382B"/>
+    <text x="38" y="38" class="f-mono" font-size="11" font-weight="700" fill="#6EE7B7">STEP 01 · LISTEN</text>
+    <text x="24" y="78" class="f-sans" font-size="19" font-weight="800" fill="#F4F8F5">현장에서 먼저 듣습니다</text>
+    <text x="24" y="108" class="f-sans" font-size="14" font-weight="500" fill="#B8D5C5">당사자 인터뷰, 실태조사, 기관 실습에서 만난</text>
+    <text x="24" y="131" class="f-sans" font-size="14" font-weight="500" fill="#B8D5C5">구체적인 불편에서 모든 도구가 출발합니다.</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(409, 4)">
+    <rect x="0" y="0" width="382" height="168" rx="16" fill="#12261D" stroke="#254738" stroke-width="1.5"/>
+    <rect x="24" y="22" width="132" height="24" rx="12" fill="#1B382B"/>
+    <text x="38" y="38" class="f-mono" font-size="11" font-weight="700" fill="#6EE7B7">STEP 02 · ACCESSIBLE</text>
+    <text x="24" y="78" class="f-sans" font-size="19" font-weight="800" fill="#F4F8F5">문턱을 낮춰 설계합니다</text>
+    <text x="24" y="108" class="f-sans" font-size="14" font-weight="500" fill="#B8D5C5">고대비 화면, 모바일 우선 동선, 직관적인 안내로</text>
+    <text x="24" y="131" class="f-sans" font-size="14" font-weight="500" fill="#B8D5C5">처음 쓰는 사람도 헤매지 않는 화면을 만듭니다.</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(816, 4)">
+    <rect x="0" y="0" width="382" height="168" rx="16" fill="#173226" stroke="#2F5E49" stroke-width="1.5"/>
+    <rect x="24" y="22" width="128" height="24" rx="12" fill="#0B7A53"/>
+    <text x="38" y="38" class="f-mono" font-size="11" font-weight="700" fill="#F4F8F5">STEP 03 · SUSTAIN</text>
+    <text x="24" y="78" class="f-sans" font-size="19" font-weight="800" fill="#F4F8F5">이어받기 쉽게 남깁니다</text>
+    <text x="24" y="108" class="f-sans" font-size="14" font-weight="500" fill="#C9DDD1">구글시트 연동, 엑셀 백업, 클라우드 배포로</text>
+    <text x="24" y="131" class="f-sans" font-size="14" font-weight="500" fill="#C9DDD1">담당자나 기수가 바뀌어도 계속 쓰이게 다듬습니다.</text>
+  </g>
+</svg>

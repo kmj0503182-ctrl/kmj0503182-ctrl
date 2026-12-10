@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">김민주 (Minju Kim) — 들은 이야기를, 쓰이는 도구로</title>
+  <desc id="heroDesc">사회복지 현장의 목소리를 누구나 바로 쓸 수 있는 배리어프리·AI 웹 도구로 만드는 김민주의 GitHub 프로필 배너</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4F8F5"/>
+      <stop offset="65%" stop-color="#EDF5F0"/>
+      <stop offset="100%" stop-color="#E3F0E8"/>
+    </linearGradient>
+    <linearGradient id="rampGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B7A53" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B7A53" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B7A53"/>
+      <stop offset="100%" stop-color="#199A6C"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#12261D" flood-opacity="0.06"/>
+    </filter>
+    <style>
+      .f-sans { font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="1196" height="376" rx="22" fill="url(#bgGrad)" stroke="#C9DDD1" stroke-width="2"/>
+
+  <!-- Subtle Dot Grid Pattern on Right -->
+  <g fill="#0B7A53" opacity="0.12">
+    <circle cx="720" cy="48" r="2"/><circle cx="752" cy="48" r="2"/><circle cx="784" cy="48" r="2"/><circle cx="816" cy="48" r="2"/><circle cx="848" cy="48" r="2"/><circle cx="880" cy="48" r="2"/>
+    <circle cx="720" cy="80" r="2"/><circle cx="752" cy="80" r="2"/><circle cx="784" cy="80" r="2"/><circle cx="816" cy="80" r="2"/><circle cx="848" cy="80" r="2"/><circle cx="880" cy="80" r="2"/>
+    <circle cx="720" cy="112" r="2"/><circle cx="752" cy="112" r="2"/><circle cx="784" cy="112" r="2"/><circle cx="816" cy="112" r="2"/><circle cx="848" cy="112" r="2"/><circle cx="880" cy="112" r="2"/>
+  </g>
+
+  <!-- Soft Ambient Glow -->
+  <circle cx="1040" cy="70" r="160" fill="#DDEFE5" opacity="0.65"/>
+  <circle cx="820" cy="330" r="120" fill="#DDEFE5" opacity="0.5"/>
+
+  <!-- LEFT COLUMN: EDITORIAL COPY -->
+  <!-- Eyebrow Pill -->
+  <rect x="56" y="52" width="366" height="32" rx="16" fill="#DDEFE5" stroke="#B8D5C5" stroke-width="1"/>
+  <!-- Sprout Icon inside Pill -->
+  <path d="M77 74 V64 M77 67 C77 62 71 60 69 63 C69 67 73 68 77 67 Z M77 65 C77 60 83 58 85 61 C85 65 81 66 77 65 Z" stroke="#0B7A53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="96" y="73" class="f-mono" font-size="12.5" font-weight="700" fill="#0B7A53" letter-spacing="0.8">SOCIAL WELFARE × ACCESSIBILITY × AI</text>
+
+  <!-- Main Headline -->
+  <text x="56" y="146" class="f-sans" font-size="44" font-weight="800" fill="#12261D" letter-spacing="-0.8">들은 이야기를,</text>
+  <text x="56" y="202" class="f-sans" font-size="44" font-weight="800" fill="#12261D" letter-spacing="-0.8">
+    <tspan fill="#0B7A53">쓰이는 도구</tspan>로 만듭니다.
+  </text>
+
+  <!-- Bio Copy -->
+  <text x="56" y="248" class="f-sans" font-size="17" font-weight="500" fill="#4B5F55">
+    사회복지 현장에서 마주한 불편과 목소리를 누구나 문턱 없이 쓸 수 있는
+  </text>
+  <text x="56" y="274" class="f-sans" font-size="17" font-weight="500" fill="#4B5F55">
+    배리어프리 웹앱과 실무 협업 도구로 구현하는 <tspan fill="#12261D" font-weight="700">김민주 (Minju Kim)</tspan> 입니다.
+  </text>
+
+  <!-- Bottom Chips -->
+  <g transform="translate(56, 304)">
+    <rect x="0" y="0" width="224" height="34" rx="10" fill="#FFFFFF" stroke="#C9DDD1" stroke-width="1.2"/>
+    <circle cx="18" cy="17" r="4.5" fill="#0B7A53"/>
+    <text x="31" y="22" class="f-sans" font-size="13.5" font-weight="600" fill="#12261D">가톨릭대학교 사회복지학과</text>
+
+    <rect x="234" y="0" width="214" height="34" rx="10" fill="#FFFFFF" stroke="#C9DDD1" stroke-width="1.2"/>
+    <text x="341" y="22" text-anchor="middle" class="f-sans" font-size="13.5" font-weight="600" fill="#4B5F55">현장 맞춤 웹 프로덕트 <tspan fill="#0B7A53" font-weight="800">11+</tspan></text>
+
+    <rect x="458" y="0" width="162" height="34" rx="10" fill="#12261D"/>
+    <text x="539" y="22" text-anchor="middle" class="f-mono" font-size="12.5" font-weight="600" fill="#DDEFE5">@kmj0503182-ctrl</text>
+  </g>
+
+  <!-- RIGHT COLUMN: BESPOKE "GENTLE RAMP & FIELD TOOLS" ILLUSTRATION -->
+  <g transform="translate(700, 44)">
+    <!-- Gentle Accessibility Ramp Shape (Not Stairs!) -->
+    <path d="M 16 266 L 434 156 L 434 282 L 16 282 Z" fill="url(#rampGrad)"/>
+    <path d="M 16 266 L 434 156" stroke="url(#accentLine)" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Ramp Milestone Nodes -->
+    <circle cx="64" cy="253" r="7" fill="#FFFFFF" stroke="#0B7A53" stroke-width="3.5"/>
+    <circle cx="230" cy="210" r="7" fill="#FFFFFF" stroke="#0B7A53" stroke-width="3.5"/>
+    <circle cx="394" cy="166" r="8" fill="#0B7A53" stroke="#FFFFFF" stroke-width="3"/>
+
+    <!-- Card 1: Field Note / Story Card (Bottom-Left) -->
+    <g transform="translate(14, 132)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="154" height="100" rx="14" fill="#FFFFFF" stroke="#C9DDD1" stroke-width="1.4"/>
+      <rect x="14" y="14" width="54" height="20" rx="6" fill="#DDEFE5"/>
+      <text x="22" y="28" class="f-mono" font-size="10.5" font-weight="700" fill="#0B7A53">01 HEAR</text>
+      <text x="14" y="54" class="f-sans" font-size="14" font-weight="700" fill="#12261D">현장의 이야기</text>
+      <rect x="14" y="66" width="112" height="6" rx="3" fill="#DDEFE5"/>
+      <rect x="14" y="78" width="82" height="6" rx="3" fill="#EDF5F0"/>
+    </g>
+
+    <!-- Card 2: Barrier-Free Map & Braille Card (Center) -->
+    <g transform="translate(154, 72)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="166" height="114" rx="14" fill="#FFFFFF" stroke="#C9DDD1" stroke-width="1.4"/>
+      <rect x="14" y="14" width="60" height="20" rx="6" fill="#DDEFE5"/>
+      <text x="22" y="28" class="f-mono" font-size="10.5" font-weight="700" fill="#0B7A53">02 BUILD</text>
+      <!-- Braille 6-dot emblem on top right -->
+      <g transform="translate(126, 15)">
+        <circle cx="4" cy="4" r="2.6" fill="#0B7A53"/>
+        <circle cx="14" cy="4" r="2.6" fill="#0B7A53"/>
+        <circle cx="4" cy="12" r="2.6" fill="#0B7A53"/>
+        <circle cx="14" cy="12" r="2.6" fill="#C9DDD1"/>
+        <circle cx="4" cy="20" r="2.6" fill="#C9DDD1"/>
+        <circle cx="14" cy="20" r="2.6" fill="#0B7A53"/>
+      </g>
+      <text x="14" y="56" class="f-sans" font-size="14" font-weight="700" fill="#12261D">문턱 없는 설계</text>
+      <text x="14" y="76" class="f-sans" font-size="12" font-weight="500" fill="#4B5F55">무장애 지도 · 수어·점자</text>
+      <rect x="14" y="90" width="62" height="10" rx="5" fill="#0B7A53" opacity="0.18"/>
+      <rect x="82" y="90" width="46" height="10" rx="5" fill="#DDEFE5"/>
+    </g>
+
+    <!-- Card 3: Deployed Tool in Use (Top-Right, Dark Pine Accent Card) -->
+    <g transform="translate(288, 12)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="162" height="126" rx="14" fill="#12261D"/>
+      <rect x="14" y="14" width="58" height="20" rx="6" fill="#1E3B2E"/>
+      <text x="22" y="28" class="f-mono" font-size="10.5" font-weight="700" fill="#7CE0B8">03 LIVE</text>
+      <!-- Checkmark badge -->
+      <circle cx="136" cy="24" r="10" fill="#0B7A53"/>
+      <path d="M131.5 24 L134.8 27.2 L141 21" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="14" y="58" class="f-sans" font-size="14.5" font-weight="700" fill="#F4F8F5">쓰이는 웹 도구</text>
+      <text x="14" y="79" class="f-sans" font-size="12" font-weight="500" fill="#B8D5C5">현장 배포 · 이어받기</text>
+      <rect x="14" y="95" width="134" height="16" rx="6" fill="#1B3529"/>
+      <circle cx="24" cy="103" r="3.5" fill="#34D399"/>
+      <text x="34" y="107" class="f-mono" font-size="10" font-weight="600" fill="#DDEFE5">workers.dev · live</text>
+    </g>
+
+    <!-- Bottom Caption under Ramp -->
+    <text x="16" y="302" class="f-mono" font-size="11.5" font-weight="600" fill="#4B5F55" letter-spacing="0.4">
+      ACCESSIBILITY RAMP · 계단 대신 누구나 오를 수 있는 완만한 경사로처럼
+    </text>
+  </g>
+</svg>
